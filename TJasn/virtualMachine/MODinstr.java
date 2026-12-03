@@ -6,7 +6,9 @@ public class MODinstr extends ZeroOperandInstruction {
 
   void execute ()
   {
-    /* ???????? */
+    int top = EXPRSTACK[ESP - 1];
+    ESP -= 1;
+    EXPRSTACK[ESP - 1] %= top;
   }
 
   public MODinstr ()

@@ -8,7 +8,9 @@ public class MULinstr extends ZeroOperandInstruction {
 
   void execute () throws VirtualMachineHaltException
   {
-      /* ???????? */
+    int top = EXPRSTACK[ESP - 1];
+    ESP -= 1;
+    EXPRSTACK[ESP - 1] *= top;
   }
 
   public MULinstr ()
